@@ -18,3 +18,4 @@ For more details check [KodeKloud](https://kodekloud.com/100-days-of-devops)
 | stmail01 | 172.16.238.17 | stmail01.stratos.xfusioncorp.com | groot | Nautilus Mail Server |
 | jump_host | Dynamic | jump_host.stratos.xfusioncorp.com | thor | Jump Server to Access Stork DC |
 | jenkins | 172.16.238.19 | jenkins.stratos.xfusioncorp.com | jenkins | Jenkins Server for CI/CD |
+# GIT_KodeKloud
